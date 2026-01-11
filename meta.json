@@ -1,0 +1,1 @@
+{"config": {"change_anki_icon": true, "play_sound_notification": true, "give_window_notification": true, "notification_delay": 60, "timed_reminders": [{"enabled": true, "time": "12:46", "include_new": true, "include_learn": true, "include_review": true, "min_count": 1, "once_per_day": false}]}}
